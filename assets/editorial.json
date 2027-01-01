@@ -1,0 +1,36 @@
+{
+  "title": {
+    "zh": "廓形",
+    "en": "VOLUME"
+  },
+  "sub": {
+    "zh": "腰围不变，裙摆能有多宽？",
+    "en": "How far can a fixed waist flare?"
+  },
+  "pages": [
+    {
+      "title": {
+        "zh": "廓形",
+        "en": "VOLUME"
+      },
+      "label": "ATELIER    /    COLLECTION 01",
+      "credit": "26 FOLDS    /    DIGITAL TOILE",
+      "caption": {
+        "zh": "腰围不变，裙摆能有多宽？",
+        "en": "How far can a fixed waist flare?"
+      },
+      "steps": [
+        {
+          "zh": "看腰线。向下滚动，裙摆的半径会逐渐扩大。",
+          "en": "Watch the waist as the hem expands."
+        },
+        {
+          "zh": "转到侧面，注意下摆的褶线如何改变轮廓。",
+          "en": "Turn to the side to see how folds shape the silhouette."
+        }
+      ],
+      "layout": "model",
+      "demo": true
+    }
+  ]
+}

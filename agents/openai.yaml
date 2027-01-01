@@ -1,0 +1,4 @@
+interface:
+  display_name: "时尚与艺术 · 专业课演示"
+  short_description: "为专业课定制主题三维模型与滚动动画，保留五套艺术指导、双语提词与放映"
+  default_prompt: "用 $fashion-art-presentation 把我的课程材料做成适合课堂展示的滚动演示，按评分要求选择风格，设计主题三维交互并写讲稿。"

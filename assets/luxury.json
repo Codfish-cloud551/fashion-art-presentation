@@ -1,0 +1,36 @@
+{
+  "title": {
+    "zh": "流金",
+    "en": "Aurea"
+  },
+  "sub": {
+    "zh": "一道高光，三次转折。",
+    "en": "One reflection, three turns."
+  },
+  "pages": [
+    {
+      "title": {
+        "zh": "流金",
+        "en": "Aurea"
+      },
+      "label": "O B J E C T      N °  0 2",
+      "credit": "POLISHED GOLD    /    CGI",
+      "caption": {
+        "zh": "一道高光，三次转折。",
+        "en": "One reflection, three turns."
+      },
+      "steps": [
+        {
+          "zh": "先找到金属表面最亮的那根线。",
+          "en": "Find the brightest line on the gold."
+        },
+        {
+          "zh": "转动指环，看高光在扭面上收窄、消失、再出现。",
+          "en": "Rotate the ring. The highlight narrows, vanishes and returns."
+        }
+      ],
+      "layout": "model",
+      "demo": true
+    }
+  ]
+}

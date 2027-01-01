@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>四针之后 · Maison Margiela</title>
+<style>*{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100dvh;background:#121110;color:#eee;font:15px -apple-system,sans-serif}canvas,footer,article{width:min(100vw,calc((100dvh - 78px)*16/9))}canvas{touch-action:none}footer{display:flex;align-items:center;gap:.65em;flex-wrap:wrap;padding:14px 2%;font-size:14px}button{font:inherit;color:inherit;border:none;background:none;cursor:pointer;padding:5px}button:hover{text-decoration:underline}input{min-width:60px;flex:1;height:3px;appearance:none;background:#87847f}input::-webkit-slider-thumb{appearance:none;width:5px;height:17px;background:white}article{padding:1em 4%;line-height:1.8;font-size:19px;border-top:1px solid #777}body:fullscreen footer,body:fullscreen article{display:none}body:fullscreen canvas{width:min(100vw,177.777vh)}@media(max-width:700px){footer{gap:5px}article{font-size:16px}}</style>
+<canvas width=1920 height=1080 aria-label="Maison Margiela"></canvas>
+<footer><button id=jacket>05 西装</button><button id=boot>08 Tabi</button><button id=restore>复位</button><button id=prev>上一页</button><output></output><button id=next>下一页</button><input type=range min=0 max=11000 value=0 aria-label="滚动推进"><button id=lang>中 / EN</button><button id=notes>讲稿</button><button id=full>全屏</button></footer><article hidden></article>
+<script type="module">
+DATA
+DRAW
+LIVE
+const img=new Image(),c=document.querySelector('canvas'),g=c.getContext('2d'),range=document.querySelector('input'),a=document.querySelector('article'),out=document.querySelector('output');
+let v=0,en=false;
+function show(x){v=Math.max(0,Math.min(10.999,x));let i=Math.floor(v),r=pages[i];if(models[i])paint(i,v-i);else plate(g,img,i,Math.min(1,(v-i)*1.32),en);lab.hidden=scrub.hidden=!models[i];scrub.value=(v-i)*1000;range.value=v*1000;out.textContent=String(i+1).padStart(2,'0')+' / 11';a.innerText=r[en?5:3]+'\n'+r[en?6:4];c.style.cursor=i===10?'pointer':models[i]?'grab':'default';c.setAttribute('aria-label',r[+en]);}
+const scrub=document.createElement('input');scrub.type='range';scrub.min=0;scrub.max=999;scrub.setAttribute('aria-label','模型拆解');scrub.oninput=()=>show(Math.floor(v)+scrub.value/1000);const lab=document.createElement('label');lab.innerText='拆解';restore.after(lab,scrub);window.show=show;img.onload=()=>show(location.hash==='#tabi'?7.08:location.hash==='#start'?.82:4.08);img.src='PLATES';
+function go(j){show(j+(models[j]?.06:.82))}
+jacket.onclick=()=>go(4);boot.onclick=()=>go(7);restore.onclick=()=>{const j=Math.floor(v);if(models[j])Object.assign(models[j],{az:0,el:0,zoom:1});go(j)};
+range.oninput=()=>show(range.value/1000);prev.onclick=()=>go(Math.floor(v)-1);next.onclick=()=>go(Math.floor(v)+1);
+lang.onclick=()=>{en=!en;show(v)};notes.onclick=()=>a.hidden=!a.hidden;full.onclick=()=>document.body.requestFullscreen();
+window.addEventListener('wheel',e=>{if(!a.hidden&&e.target===a)return;e.preventDefault();const j=Math.floor(v),o=models[j];if(o&&e.ctrlKey){o.zoom=Math.max(.55,Math.min(1.75,o.zoom*Math.exp(e.deltaY*.006)));show(v);return}
+let w=v+Math.max(-96,Math.min(96,e.deltaY))/1250;
+if(o&&!e.shiftKey)w=Math.min(j+.999,Math.max(j,w));show(w)},{passive:false});
+window.onkeydown=e=>{if(e.target===range&&e.key.startsWith('Arrow'))range.blur();if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(Math.floor(v)+(e.key==='ArrowRight'?1:-1));return}if(e.code==='Space')e.target.blur();let x=({ArrowRight:Math.floor(v)+1.82,ArrowLeft:Math.floor(v)-.18,ArrowDown:v+.1,ArrowUp:v-.1,' ':v%1<.45?Math.floor(v)+.5:v%1<.85?Math.floor(v)+.94:Math.floor(v)+1,Home:0,End:10})[e.key];if(x!==undefined){e.preventDefault();show(x)}};
+let y,x0;c.onpointerdown=e=>{x0=e.clientX;y=e.clientY;c.setPointerCapture(e.pointerId)};c.onpointermove=e=>{if(y!=null){const o=models[Math.floor(v)];if(o){o.az-=(e.clientX-x0)*.009;o.el=Math.max(-1.8,Math.min(1.5,o.el+(e.clientY-y)*.009));show(v)}else show(v+(y-e.clientY)/350);y=e.clientY;x0=e.clientX}};c.onlostpointercapture=()=>y=null;
+c.onclick=e=>{let j=Math.floor((e.offsetY/c.clientHeight*1080-199)/96);if(v>=10&&refs[j])window.open(refs[j][2],'_blank','noopener')};c.ondblclick=()=>{if(document.fullscreenElement)document.exitFullscreen()};
+</script></html>

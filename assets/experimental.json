@@ -1,0 +1,36 @@
+{
+  "title": {
+    "zh": "相位",
+    "en": "PHASE"
+  },
+  "sub": {
+    "zh": "一百二十八个圆环如何成结？",
+    "en": "Can 128 loops tie a knot?"
+  },
+  "pages": [
+    {
+      "title": {
+        "zh": "相位",
+        "en": "PHASE"
+      },
+      "label": "FORM LAB    +    05",
+      "credit": "128 LOOPS    /    STUDY 05",
+      "caption": {
+        "zh": "一百二十八个圆环如何成结？",
+        "en": "Can 128 loops tie a knot?"
+      },
+      "steps": [
+        {
+          "zh": "从一条螺旋线开始，注意环与环之间的距离。",
+          "en": "Begin with the helix and look at the gaps between rings."
+        },
+        {
+          "zh": "圆环沿三叶结轨迹排列。反向滚动，找到形状散开的那一刻。",
+          "en": "The rings trace a trefoil. Reverse the scroll to find where the knot dissolves."
+        }
+      ],
+      "layout": "model",
+      "demo": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": {
+    "zh": "间隙",
+    "en": "Intervals"
+  },
+  "sub": {
+    "zh": "走到侧面，留意缝隙。",
+    "en": "Step aside. Watch the gaps."
+  },
+  "pages": [
+    {
+      "title": {
+        "zh": "间隙",
+        "en": "Intervals"
+      },
+      "label": "ROOM 03     /     INSTALLATION",
+      "credit": "23 PLANES   /   DIGITAL MODEL",
+      "caption": {
+        "zh": "走到侧面，留意缝隙。",
+        "en": "Step aside. Watch the gaps."
+      },
+      "steps": [
+        {
+          "zh": "从正面看，二十三块板围出一道拱。",
+          "en": "From the front, twenty-three plates trace an arch."
+        },
+        {
+          "zh": "当板片错开，视点向右移动，你还能看见完整的拱吗？",
+          "en": "As the plates separate and you move right, can you still see the arch?"
+        }
+      ],
+      "layout": "model",
+      "demo": true
+    }
+  ]
+}

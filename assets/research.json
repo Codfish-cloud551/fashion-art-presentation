@@ -1,0 +1,36 @@
+{
+  "title": {
+    "zh": "平纹",
+    "en": "1 × 1"
+  },
+  "sub": {
+    "zh": "蓝色为经，橙色为纬。",
+    "en": "Blue warp, orange weft."
+  },
+  "pages": [
+    {
+      "title": {
+        "zh": "平纹",
+        "en": "1 × 1"
+      },
+      "label": "FIG 04    /    TEXTILE STRUCTURE",
+      "credit": "13 × 13    /    WEAVE MODEL",
+      "caption": {
+        "zh": "蓝色为经，橙色为纬。",
+        "en": "Blue warp, orange weft."
+      },
+      "steps": [
+        {
+          "zh": "先看分开的两组纱线，每组十三根。",
+          "en": "Start with two separate sets of thirteen yarns."
+        },
+        {
+          "zh": "拖到侧面，沿一根橙线观察一上一下的交织规律。",
+          "en": "Follow an orange yarn from the side as it crosses over and under."
+        }
+      ],
+      "layout": "model",
+      "demo": true
+    }
+  ]
+}

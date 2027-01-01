@@ -1,0 +1,9 @@
+{
+ "title":{"zh":"褶裥与光","en":"Pleats in Light"},
+ "sub":{"zh":"一张纸，三种观看方式","en":"A study in paper, shadow and distance"},
+ "pages":[
+ {"label":"01   /   MATERIAL STUDY","title":{"zh":"褶裥与光","en":"Pleats in Light"},"caption":{"zh":"折痕如何改变我们对厚度的判断？","en":"Can a fold make paper look heavier?"},"credit":"FIG. 01    /    DIGITAL FOLD STUDY","steps":[{"zh":"请先看画面中的纸面。你觉得它有多厚？","en":"Look at the paper. How thick do you think it is?"},{"zh":"我想用同一张纸，看看折痕怎样影响我们的判断。","en":"I want to see how a crease changes that judgment while the sheet stays the same."}]},
+ {"label":"02   /   CLOSE READING","title":{"zh":"沿着阴影看","en":"Follow the shade"},"caption":{"zh":"最深的暗部紧贴折线。","en":"The darkest band hugs the crease."},"credit":"FIG. 02    /    SCHEMATIC DETAIL","steps":[{"zh":"从亮面向右看，找到第一次突然变暗的地方。","en":"Follow the bright surface to the first abrupt change in tone."},{"zh":"在这张示意图中，明暗交界给了我们判断起伏的线索。","en":"In this drawing, the edge of the shadow gives us a clue to depth."}]},
+ {"label":"03   /   NEXT TEST","title":{"zh":"移动光源","en":"Move the light"},"caption":{"zh":"固定折距，比较正面光和侧面光。","en":"Keep the folds fixed. Compare front and side light."},"credit":"PROPOSAL    /    STUDIO TEST","steps":[{"zh":"这仍是一个假设。下一步我会固定纸张和相机，只改变灯的位置。","en":"This is still a hypothesis. I would keep the paper and camera still and move only the lamp."}]}
+ ]
+}
